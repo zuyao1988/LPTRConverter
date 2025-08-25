@@ -7,18 +7,42 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AE3754212C2511BB005CDD30 /* CustomFunction.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3754202C2511BB005CDD30 /* CustomFunction.swift */; };
+		AE74EAD22C2115AF001169DA /* UIImage+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE74EAD12C2115AF001169DA /* UIImage+Extensions.swift */; };
 		AEB88E082C1969CA00F2EA01 /* LOTRConverter17App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB88E072C1969CA00F2EA01 /* LOTRConverter17App.swift */; };
 		AEB88E0A2C1969CA00F2EA01 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB88E092C1969CA00F2EA01 /* ContentView.swift */; };
 		AEB88E0C2C1969CC00F2EA01 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEB88E0B2C1969CC00F2EA01 /* Assets.xcassets */; };
 		AEB88E0F2C1969CC00F2EA01 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEB88E0E2C1969CC00F2EA01 /* Preview Assets.xcassets */; };
+		AEF17ED82E5BDDD50095AD2A /* SelectCurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17ED72E5BDDD50095AD2A /* SelectCurrency.swift */; };
+		AEF17EDA2E5BDF360095AD2A /* CurrencyIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17ED92E5BDF360095AD2A /* CurrencyIcon.swift */; };
+		AEF17EDC2E5BEACB0095AD2A /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EDB2E5BEAC90095AD2A /* Currency.swift */; };
+		AEF17EDE2E5BF1080095AD2A /* IconGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EDD2E5BF1080095AD2A /* IconGrid.swift */; };
+		AEF17EE02E5C13010095AD2A /* CurrencyTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EDF2E5C12F80095AD2A /* CurrencyTip.swift */; };
+		AEF17EE22E5C1BFC0095AD2A /* ConversionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EE12E5C1BFB0095AD2A /* ConversionState.swift */; };
+		AEF17EE62E5C1C400095AD2A /* UserDefaultsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EE52E5C1C3A0095AD2A /* UserDefaultsManager.swift */; };
+		AEF17EE82E5C1F830095AD2A /* CurrencyInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF17EE72E5C1F640095AD2A /* CurrencyInputView.swift */; };
+		AEF6419E2C217644007A32AC /* ExchangeInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF6419D2C217644007A32AC /* ExchangeInfo.swift */; };
+		AEF641A02C226277007A32AC /* ExchangeRate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF6419F2C226277007A32AC /* ExchangeRate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AE3754202C2511BB005CDD30 /* CustomFunction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomFunction.swift; sourceTree = "<group>"; };
+		AE74EAD12C2115AF001169DA /* UIImage+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+Extensions.swift"; sourceTree = "<group>"; };
 		AEB88E042C1969CA00F2EA01 /* LOTRConverter17.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LOTRConverter17.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AEB88E072C1969CA00F2EA01 /* LOTRConverter17App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LOTRConverter17App.swift; sourceTree = "<group>"; };
 		AEB88E092C1969CA00F2EA01 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AEB88E0B2C1969CC00F2EA01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AEB88E0E2C1969CC00F2EA01 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		AEF17ED72E5BDDD50095AD2A /* SelectCurrency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectCurrency.swift; sourceTree = "<group>"; };
+		AEF17ED92E5BDF360095AD2A /* CurrencyIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyIcon.swift; sourceTree = "<group>"; };
+		AEF17EDB2E5BEAC90095AD2A /* Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Currency.swift; sourceTree = "<group>"; };
+		AEF17EDD2E5BF1080095AD2A /* IconGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconGrid.swift; sourceTree = "<group>"; };
+		AEF17EDF2E5C12F80095AD2A /* CurrencyTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyTip.swift; sourceTree = "<group>"; };
+		AEF17EE12E5C1BFB0095AD2A /* ConversionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionState.swift; sourceTree = "<group>"; };
+		AEF17EE52E5C1C3A0095AD2A /* UserDefaultsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsManager.swift; sourceTree = "<group>"; };
+		AEF17EE72E5C1F640095AD2A /* CurrencyInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyInputView.swift; sourceTree = "<group>"; };
+		AEF6419D2C217644007A32AC /* ExchangeInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExchangeInfo.swift; sourceTree = "<group>"; };
+		AEF6419F2C226277007A32AC /* ExchangeRate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExchangeRate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +75,20 @@
 		AEB88E062C1969CA00F2EA01 /* LOTRConverter17 */ = {
 			isa = PBXGroup;
 			children = (
+				AEF17EE42E5C1C330095AD2A /* Manager */,
+				AEF17EE32E5C1C020095AD2A /* Model */,
 				AEB88E072C1969CA00F2EA01 /* LOTRConverter17App.swift */,
 				AEB88E092C1969CA00F2EA01 /* ContentView.swift */,
+				AEF17EE72E5C1F640095AD2A /* CurrencyInputView.swift */,
+				AEF17EDF2E5C12F80095AD2A /* CurrencyTip.swift */,
+				AEF17EDB2E5BEAC90095AD2A /* Currency.swift */,
+				AEF17ED92E5BDF360095AD2A /* CurrencyIcon.swift */,
+				AEF6419D2C217644007A32AC /* ExchangeInfo.swift */,
+				AEF6419F2C226277007A32AC /* ExchangeRate.swift */,
+				AEF17ED72E5BDDD50095AD2A /* SelectCurrency.swift */,
+				AEF17EDD2E5BF1080095AD2A /* IconGrid.swift */,
+				AE3754202C2511BB005CDD30 /* CustomFunction.swift */,
+				AE74EAD12C2115AF001169DA /* UIImage+Extensions.swift */,
 				AEB88E0B2C1969CC00F2EA01 /* Assets.xcassets */,
 				AEB88E0D2C1969CC00F2EA01 /* Preview Content */,
 			);
@@ -65,6 +101,22 @@
 				AEB88E0E2C1969CC00F2EA01 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AEF17EE32E5C1C020095AD2A /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				AEF17EE12E5C1BFB0095AD2A /* ConversionState.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		AEF17EE42E5C1C330095AD2A /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				AEF17EE52E5C1C3A0095AD2A /* UserDefaultsManager.swift */,
+			);
+			path = Manager;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -137,8 +189,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AEF17EE82E5C1F830095AD2A /* CurrencyInputView.swift in Sources */,
+				AEF17EDC2E5BEACB0095AD2A /* Currency.swift in Sources */,
+				AEF6419E2C217644007A32AC /* ExchangeInfo.swift in Sources */,
+				AEF17EDA2E5BDF360095AD2A /* CurrencyIcon.swift in Sources */,
+				AEF17EE22E5C1BFC0095AD2A /* ConversionState.swift in Sources */,
+				AEF641A02C226277007A32AC /* ExchangeRate.swift in Sources */,
+				AE74EAD22C2115AF001169DA /* UIImage+Extensions.swift in Sources */,
 				AEB88E0A2C1969CA00F2EA01 /* ContentView.swift in Sources */,
+				AE3754212C2511BB005CDD30 /* CustomFunction.swift in Sources */,
 				AEB88E082C1969CA00F2EA01 /* LOTRConverter17App.swift in Sources */,
+				AEF17EE62E5C1C400095AD2A /* UserDefaultsManager.swift in Sources */,
+				AEF17EDE2E5BF1080095AD2A /* IconGrid.swift in Sources */,
+				AEF17EE02E5C13010095AD2A /* CurrencyTip.swift in Sources */,
+				AEF17ED82E5BDDD50095AD2A /* SelectCurrency.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -278,8 +342,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -307,8 +371,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
