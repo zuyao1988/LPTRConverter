@@ -8,6 +8,8 @@
 import SwiftUI
 import TipKit
 
+
+// challenges 4, not in use
 struct CurrencyInputView: View {
     @Binding var currency: Currency
     @Binding var amount: String
